@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Quantum Measurement Problem</title>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+
+  <!-- ====== MAIN SCREEN ====== -->
+  <div id="main-screen" class="screen active">
+
+    <!-- Part 1 -->
+    <div id="part1" class="part active">
+      <div class="part-header">
+        <h2>Part 1 &mdash; The Wave</h2>
+        <p class="part-label">Without observation, the electron behaves as a wave and produces an interference pattern</p>
+      </div>
+      <canvas id="canvas1"></canvas>
+    </div>
+
+    <!-- Part 2 -->
+    <div id="part2" class="part">
+      <div class="part-header">
+        <h2>Part 2 &mdash; The Observer</h2>
+        <p class="part-label">Observation collapses the wave function &mdash; the electron becomes a particle passing through one slit</p>
+      </div>
+      <canvas id="canvas2"></canvas>
+    </div>
+
+    <!-- Part 3 -->
+    <div id="part3" class="part">
+      <div class="part-header">
+        <h2>Part 3 &mdash; Copenhagen Interpretation</h2>
+        <p class="part-label">Measurement forces the quantum system into a single definite state</p>
+      </div>
+      <div class="copenhagen-layout">
+        <canvas id="canvas3"></canvas>
+        <div class="probability-panel">
+          <div class="prob-title">WAVE FUNCTION &psi;</div>
+          <div class="prob-superposition" id="superposition-label">SUPERPOSITION STATE</div>
+
+          <div class="prob-positions">
+            <div class="prob-item">
+              <div class="prob-item-header">
+                <span class="pos-label">Position A</span>
+                <span class="prob-value" id="val-a">33%</span>
+              </div>
+              <div class="prob-bar-container">
+                <div class="prob-bar" id="bar-a" style="width:33%"></div>
+              </div>
+            </div>
+            <div class="prob-item">
+              <div class="prob-item-header">
+                <span class="pos-label">Position B</span>
+                <span class="prob-value" id="val-b">34%</span>
+              </div>
+              <div class="prob-bar-container">
+                <div class="prob-bar" id="bar-b" style="width:34%"></div>
+              </div>
+            </div>
+            <div class="prob-item">
+              <div class="prob-item-header">
+                <span class="pos-label">Position C</span>
+                <span class="prob-value" id="val-c">33%</span>
+              </div>
+              <div class="prob-bar-container">
+                <div class="prob-bar" id="bar-c" style="width:33%"></div>
+              </div>
+            </div>
+          </div>
+
+          <button class="measure-btn" id="measure-btn">
+            &#x25BA;&nbsp; Trigger Measurement
+          </button>
+
+          <div class="collapse-status" id="collapse-status"></div>
+
+          <div class="panel-footer">
+            <div class="footer-line">|ψ⟩ = α|A⟩ + β|B⟩ + γ|C⟩</div>
+            <div class="footer-sub">Born rule: P(x) = |ψ(x)|²</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-part="1" id="nav1">
+        <span class="nav-icon">&#x223F;</span>
+        <span class="nav-label">Part 1: The Wave</span>
+      </button>
+      <button class="nav-btn" data-part="2" id="nav2">
+        <span class="nav-icon">&#x25CE;</span>
+        <span class="nav-label">Part 2: The Observer</span>
+      </button>
+      <button class="nav-btn" data-part="3" id="nav3">
+        <span class="nav-icon">&psi;</span>
+        <span class="nav-label">Part 3: Copenhagen</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>

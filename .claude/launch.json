@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "quantum-sim",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3742", "."],
+      "port": 3742
+    }
+  ]
+}
